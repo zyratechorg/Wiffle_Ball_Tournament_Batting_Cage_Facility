@@ -191,3 +191,64 @@ header nav a.text-primary::after {
 #main-header.bg-white\/90 .xl\:hidden button i {
     color: #0f172a !important;
 }
+
+/* ==========================================
+   Dark Mode Accessibility & Contrast Enhancements
+   ========================================== */
+
+/* Enforce high text contrast for inputs, selects, textareas, and select options in dark mode */
+.dark input:not([type="checkbox"]):not([type="radio"]),
+.dark select,
+.dark textarea {
+    color: #f8fafc !important;
+}
+
+/* Ensure placeholder visibility in dark mode is clean */
+.dark input::placeholder,
+.dark textarea::placeholder {
+    color: #94a3b8 !important; /* text-slate-400 for high-contrast visibility */
+}
+
+/* Improve select menu options dropdown readability in dark mode */
+.dark select option {
+    background-color: #1e293b !important;
+    color: #f8fafc !important;
+}
+
+/* Enforce distinct borders and backgrounds for dark-themed form elements (excluding glassmorphic auth cards) */
+.dark input:not([type="checkbox"]):not([type="radio"]):not(.backdrop-blur-2xl *),
+.dark select:not(.backdrop-blur-2xl *),
+.dark textarea:not(.backdrop-blur-2xl *) {
+    background-color: #0f172a !important;
+    border: 1px solid #475569 !important; /* solid slate-600 border for distinct structure */
+}
+
+/* Ensure focus states look premium and highly visible (excluding glassmorphic auth cards) */
+.dark input:focus:not(.backdrop-blur-2xl *),
+.dark select:focus:not(.backdrop-blur-2xl *),
+.dark textarea:focus:not(.backdrop-blur-2xl *) {
+    border-color: #2563EB !important; /* primary blue on focus */
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25) !important;
+}
+
+/* Improve label text contrast and visibility in dark mode */
+.dark label {
+    color: #cbd5e1 !important; /* text-slate-300 */
+    opacity: 0.85 !important;  /* override low opacity to ensure crisp contrast */
+}
+
+/* Supporting text, descriptions, and paragraph readability overrides in dark mode */
+.dark p.text-slate-600,
+.dark span.text-slate-600,
+.dark div.text-slate-600,
+.dark p.text-slate-500,
+.dark span.text-slate-500,
+.dark div.text-slate-500 {
+    color: #cbd5e1 !important; /* upgrade from dark grays to light slate-300 */
+}
+
+.dark p.text-slate-400,
+.dark span.text-slate-400,
+.dark div.text-slate-400 {
+    color: #e2e8f0 !important; /* upgrade to slate-200 for outstanding readability */
+}
