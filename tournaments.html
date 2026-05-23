@@ -41,7 +41,7 @@
 
                 <!-- Desktop Navigation (Pill Shape) -->
                 <div
-                    class="hidden xl:flex items-center gap-6 bg-white/5 backdrop-blur-xl border border-white/10 px-6 py-3 rounded-full">
+                    class="hidden xl:flex items-center gap-6 bg-white/5 backdrop-blur-xl border border-white/10 px-6 h-10 rounded-full">
                     <a href="index.html"
                         class="font-bold text-[10px] uppercase tracking-widest text-white hover:text-primary transition-colors">Home</a>
                     <a href="home2.html"
@@ -73,12 +73,11 @@
                         <span class="text-[10px] font-bold text-white uppercase">RTL</span>
                     </button>
                     <a href="batting-cages.html"
-                        class="bg-primary hover:bg-blue-700 text-white px-5 py-2 rounded-full font-bold text-[10px] transition-all transform hover:scale-105 shadow-lg whitespace-nowrap">
+                        class="flex items-center justify-center bg-primary hover:bg-blue-700 text-white px-5 h-10 rounded-full font-bold text-[10px] transition-all transform hover:scale-105 shadow-lg whitespace-nowrap">
                         Book a Cage
                     </a>
                     <a href="signup.html"
-                        class="bg-secondary hover:bg-orange-600 text-white px-5 py-2 rounded-full font-bold text-[10px] transition-all transform hover:scale-105 shadow-lg whitespace-nowrap">Sign
-                        Up</a>
+                        class="flex items-center justify-center bg-secondary hover:bg-orange-600 text-white px-5 h-10 rounded-full font-bold text-[10px] transition-all transform hover:scale-105 shadow-lg whitespace-nowrap">Sign Up</a>
                 </div>
 
                 <!-- Mobile Actions -->
@@ -331,18 +330,58 @@
                 <h2 class="text-5xl font-sports text-slate-900 dark:text-white mb-12">PAST <span class="text-secondary">CHAMPIONS</span>
                 </h2>
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-                    <img src="assets/images/championship_trophies.png"
-                        class="rounded-2xl grayscale hover:grayscale-0 transition-all cursor-pointer h-64 w-full object-cover"
-                        alt="Champ 1">
-                    <img src="assets/images/adult_wiffle_competitive.png"
-                        class="rounded-2xl grayscale hover:grayscale-0 transition-all cursor-pointer h-64 w-full object-cover"
-                        alt="Champ 2">
-                    <img src="assets/images/youth_wiffle_action.png"
-                        class="rounded-2xl grayscale hover:grayscale-0 transition-all cursor-pointer h-64 w-full object-cover"
-                        alt="Champ 3">
-                    <img src="assets/images/hero-stadium.png"
-                        class="rounded-2xl grayscale hover:grayscale-0 transition-all cursor-pointer h-64 w-full object-cover"
-                        alt="Champ 4">
+                    <!-- Champ 1 -->
+                    <div class="relative group rounded-2xl overflow-hidden cursor-pointer h-64 w-full">
+                        <img src="assets/images/championship_trophies.png"
+                            class="grayscale hover:grayscale-0 transition-all duration-500 w-full h-full object-cover group-hover:scale-105"
+                            alt="Champ 1">
+                        <!-- Description Overlay -->
+                        <div class="absolute inset-0 bg-slate-950/85 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-4 pointer-events-none">
+                            <div class="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                <h4 class="text-xl font-sports text-white mb-1 uppercase">Hall of Fame Trophies</h4>
+                                <p class="text-xs text-slate-300">The ultimate prize awaiting the summer champions at the Strike Zone Arena.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Champ 2 -->
+                    <div class="relative group rounded-2xl overflow-hidden cursor-pointer h-64 w-full">
+                        <img src="assets/images/adult_wiffle_competitive.png"
+                            class="grayscale hover:grayscale-0 transition-all duration-500 w-full h-full object-cover group-hover:scale-105"
+                            alt="Champ 2">
+                        <!-- Description Overlay -->
+                        <div class="absolute inset-0 bg-slate-950/85 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-4 pointer-events-none">
+                            <div class="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                <h4 class="text-xl font-sports text-white mb-1 uppercase">Adult Pro League</h4>
+                                <p class="text-xs text-slate-300">High-intensity pitching and competitive games in the 18+ Division tournaments.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Champ 3 -->
+                    <div class="relative group rounded-2xl overflow-hidden cursor-pointer h-64 w-full">
+                        <img src="assets/images/youth_wiffle_action.png"
+                            class="grayscale hover:grayscale-0 transition-all duration-500 w-full h-full object-cover group-hover:scale-105"
+                            alt="Champ 3">
+                        <!-- Description Overlay -->
+                        <div class="absolute inset-0 bg-slate-950/85 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-4 pointer-events-none">
+                            <div class="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                <h4 class="text-xl font-sports text-white mb-1 uppercase">Youth League Action</h4>
+                                <p class="text-xs text-slate-300">Rising stars demonstrating exceptional bat speed and form in the Youth division.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Champ 4 -->
+                    <div class="relative group rounded-2xl overflow-hidden cursor-pointer h-64 w-full">
+                        <img src="assets/images/hero-stadium.png"
+                            class="grayscale hover:grayscale-0 transition-all duration-500 w-full h-full object-cover group-hover:scale-105"
+                            alt="Champ 4">
+                        <!-- Description Overlay -->
+                        <div class="absolute inset-0 bg-slate-950/85 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-4 pointer-events-none">
+                            <div class="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                <h4 class="text-xl font-sports text-white mb-1 uppercase">Summer Slam Arena</h4>
+                                <p class="text-xs text-slate-300">Our main stadium field packed with fans during the championship night.</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
