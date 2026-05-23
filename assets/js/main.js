@@ -264,4 +264,31 @@ document.addEventListener('DOMContentLoaded', () => {
             lucide.createIcons();
         });
     });
+
+    // Password Visibility Toggle
+    const passwordFields = document.querySelectorAll('input[type="password"]');
+    passwordFields.forEach(field => {
+        const container = field.closest('.relative');
+        if (!container) return;
+        
+        const toggleBtn = container.querySelector('.toggle-password');
+        if (toggleBtn) {
+            toggleBtn.addEventListener('click', () => {
+                const icon = toggleBtn.querySelector('i');
+                if (field.type === 'password') {
+                    field.type = 'text';
+                    if (icon) {
+                        icon.setAttribute('data-lucide', 'eye-off');
+                    }
+                } else {
+                    field.type = 'password';
+                    if (icon) {
+                        icon.setAttribute('data-lucide', 'eye');
+                    }
+                }
+                lucide.createIcons();
+            });
+        }
+    });
 });
+
